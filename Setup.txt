@@ -1,0 +1,10 @@
+# API Token to Kaggle
+/home/pete-fed/.config/kaggle/kaggle.json
+
+# Setup and start
+cd /home/pete-fed/kaggle_practice
+
+python3 -m venv venv
+source venv/bin/activate
+
+jupyter lab
